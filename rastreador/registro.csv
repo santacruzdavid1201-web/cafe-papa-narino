@@ -23,3 +23,19 @@ revisado,id,tipo,estado_http,estado,ultima_modificacion,tamano,detalle
 2026-12-01 00:08 UTC,fnc_pagina,pagina,,no accesible desde el servidor,,,ConnectionError
 2026-12-01 00:08 UTC,pib_actividad,archivo,200,sin cambios frente a la copia,"Fri, 03 Jul 2026 18:49:09 GMT",835339,
 2026-12-01 00:08 UTC,mapa,archivo,200,sin cambios,,279608,
+2026-12-08 00:31 UTC,eva_2019_2025,socrata,200,sin cambios,2026-08-28,,
+2026-12-08 00:31 UTC,eva_2007_2018,socrata,200,sin cambios,2019-11-24,,
+2026-12-08 00:31 UTC,sipsa_2024,archivo,200,sin cambios,"Mon, 17 Feb 2025 19:20:20 GMT",1656271,
+2026-12-08 00:31 UTC,sipsa_pagina,pagina,200,sin cambios,,,fd7d499fa4d7ac8b
+2026-12-08 00:31 UTC,fnc_precios,archivo,404,error HTTP 404,,,
+2026-12-08 00:31 UTC,fnc_pagina,pagina,200,versión nueva publicada,,,90335f34c1ebb36c
+2026-12-08 00:31 UTC,pib_actividad,archivo,200,sin cambios frente a la copia,"Fri, 03 Jul 2026 18:49:09 GMT",835339,
+2026-12-08 00:31 UTC,mapa,archivo,200,sin cambios,,279608,
+2026-12-08 00:33 UTC,eva_2019_2025,socrata,200,sin cambios,2026-08-28,,
+2026-12-08 00:33 UTC,eva_2007_2018,socrata,200,sin cambios,2019-11-24,,
+2026-12-08 00:33 UTC,sipsa_2024,archivo,200,sin cambios,"Mon, 17 Feb 2025 19:20:20 GMT",1656271,
+2026-12-08 00:33 UTC,sipsa_pagina,pagina,200,sin cambios,,,fd7d499fa4d7ac8b
+2026-12-08 00:33 UTC,fnc_precios,archivo,404,error HTTP 404,,,
+2026-12-08 00:33 UTC,fnc_pagina,pagina,200,sin cambios,,,90335f34c1ebb36c
+2026-12-08 00:33 UTC,pib_actividad,archivo,200,sin cambios frente a la copia,"Fri, 03 Jul 2026 18:49:09 GMT",835339,
+2026-12-08 00:33 UTC,mapa,archivo,200,sin cambios,,279608,
