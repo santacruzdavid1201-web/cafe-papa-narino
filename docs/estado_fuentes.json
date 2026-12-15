@@ -1,6 +1,6 @@
 {
  "proyecto": "Café, papa y valor agregado agropecuario en Nariño",
- "revisado": "2026-12-08 00:33 UTC",
+ "revisado": "2026-12-15 08:43 UTC",
  "fuentes": [
   {
    "estado_http": 200,
@@ -12,7 +12,7 @@
    "entidad": "MinAgricultura – UPRA",
    "tipo": "socrata",
    "url": "https://www.datos.gov.co/Agricultura-y-Desarrollo-Rural/Evaluaciones-Agropecuarias-Municipales-EVA-2019-20/uejq-wxrr",
-   "revisado": "2026-12-08 00:33 UTC"
+   "revisado": "2026-12-15 08:43 UTC"
   },
   {
    "estado_http": 200,
@@ -24,7 +24,7 @@
    "entidad": "MinAgricultura – UPRA",
    "tipo": "socrata",
    "url": "https://www.datos.gov.co/d/2pnw-mmge",
-   "revisado": "2026-12-08 00:33 UTC"
+   "revisado": "2026-12-15 08:43 UTC"
   },
   {
    "estado_http": 200,
@@ -38,7 +38,7 @@
    "entidad": "DANE",
    "tipo": "archivo",
    "url": "https://www.dane.gov.co/files/operaciones/SIPSA/anex-SIPSA-SerieHistoricaMayorista-2024.xlsx",
-   "revisado": "2026-12-08 00:33 UTC"
+   "revisado": "2026-12-15 08:43 UTC"
   },
   {
    "estado_http": 200,
@@ -61,7 +61,7 @@
    "entidad": "DANE",
    "tipo": "pagina",
    "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/agropecuario/sistema-de-informacion-de-precios-sipsa/mayoristas-boletin-mensual-1",
-   "revisado": "2026-12-08 00:33 UTC"
+   "revisado": "2026-12-15 08:43 UTC"
   },
   {
    "estado_http": 404,
@@ -75,21 +75,21 @@
    "entidad": "Federación Nacional de Cafeteros",
    "tipo": "archivo",
    "url": "https://federaciondecafeteros.org/wp-content/uploads/2026/09/Precios-area-y-produccion-de-cafe-Noviembre-2026.xlsx",
-   "revisado": "2026-12-08 00:33 UTC"
+   "revisado": "2026-12-15 08:43 UTC"
   },
   {
    "estado_http": 200,
    "enlaces": [
-    "https://federaciondecafeteros.org/wp-content/uploads/2026/09/Precios-area-y-produccion-de-cafe-Diciembre-2026.xlsx"
+    "https://federaciondecafeteros.org/wp-content/uploads/2026/09/Precios-area-y-produccion-de-cafe-Diciembre-2026-1.xlsx"
    ],
-   "huella_enlaces": "90335f34c1ebb36c",
+   "huella_enlaces": "d2492cf96775bc95",
    "estado": "sin cambios",
    "id": "fnc_pagina",
    "nombre": "Página de estadísticas cafeteras (nuevos archivos)",
    "entidad": "Federación Nacional de Cafeteros",
    "tipo": "pagina",
    "url": "https://federaciondecafeteros.org/wp/estadisticas-cafeteras/",
-   "revisado": "2026-12-08 00:33 UTC"
+   "revisado": "2026-12-15 08:43 UTC"
   },
   {
    "estado_http": 200,
@@ -103,7 +103,7 @@
    "entidad": "DANE",
    "tipo": "archivo",
    "url": "https://www.dane.gov.co/files/operaciones/PIB/anex-PIBDep-Activecono-2025pr.xlsx",
-   "revisado": "2026-12-08 00:33 UTC"
+   "revisado": "2026-12-15 08:43 UTC"
   },
   {
    "estado_http": 200,
@@ -117,7 +117,7 @@
    "entidad": "DANE vía GitHub",
    "tipo": "archivo",
    "url": "https://raw.githubusercontent.com/caticoa3/colombia_mapa/master/co_2018_MGN_MPIO_POLITICO.geojson",
-   "revisado": "2026-12-08 00:33 UTC"
+   "revisado": "2026-12-15 08:43 UTC"
   }
  ]
 }
